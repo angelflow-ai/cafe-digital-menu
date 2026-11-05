@@ -1,0 +1,5 @@
+export const PAYMENT_CONFIG = {
+  UPI_ID: "Q066769047@ybl",
+  PAYEE_NAME: "THE INFUSION SAGA"
+};
+

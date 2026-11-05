@@ -1,0 +1,19 @@
+{
+  "name": "the-infusion-saga",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack restaurant web application for The Infusion Saga.",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run dev",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "check-db": "node --check server/src/db.js",
+    "test:order-flow": "node scripts/verify-order-flow.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

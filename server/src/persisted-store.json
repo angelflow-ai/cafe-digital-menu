@@ -1,0 +1,7443 @@
+{
+  "outlets": [
+    {
+      "name": "The Infusion Saga - Near SKIT",
+      "slug": "near-skit",
+      "address": "",
+      "billingAddress": "A155, Ramnagariya Rd, Mahadev Nagar, Jagatpura, Jaipur, Rajasthan 302017",
+      "phone": "",
+      "upiId": "",
+      "qrImage": "",
+      "isActive": true,
+      "openingTime": "",
+      "closingTime": "",
+      "id": "outlet-near-skit",
+      "createdAt": "2026-08-04T02:47:58.922Z",
+      "updatedAt": "2026-08-04T02:47:58.922Z"
+    },
+    {
+      "name": "The Infusion Saga - Near High Street",
+      "slug": "near-high-street",
+      "address": "",
+      "phone": "",
+      "upiId": "",
+      "qrImage": "",
+      "isActive": true,
+      "openingTime": "",
+      "closingTime": "",
+      "id": "outlet-near-high-street",
+      "createdAt": "2026-08-04T02:47:58.922Z",
+      "updatedAt": "2026-08-04T02:47:58.922Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "hot-drinks",
+      "name": "Hot Drinks",
+      "icon": "Coffee",
+      "sortOrder": 1,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cold-drinks",
+      "name": "Cold Drinks",
+      "icon": "CupSoda",
+      "sortOrder": 10,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "coconut-water",
+      "name": "Coconut Water",
+      "icon": "Droplet",
+      "sortOrder": 15,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "icon": "Sandwich",
+      "sortOrder": 20,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "dessert",
+      "name": "Dessert",
+      "icon": "CakeSlice",
+      "sortOrder": 30,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "water-bottles",
+      "name": "Water Bottles",
+      "icon": "Droplet",
+      "sortOrder": 32,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cigarettes",
+      "name": "Cigarettes",
+      "icon": "Smoking",
+      "sortOrder": 35,
+      "outletId": "outlet-near-skit"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "personal-blend-chai",
+      "name": "Personal Blend Chai",
+      "categoryId": "hot-drinks",
+      "subcategory": "Chai",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Chai/Personal Blend Chai.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 48
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "black-tea",
+      "name": "Black Tea",
+      "categoryId": "hot-drinks",
+      "subcategory": "Chai",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Chai/Black Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 48
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-tea",
+      "name": "Green Tea",
+      "categoryId": "hot-drinks",
+      "subcategory": "Chai",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Chai/Green Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 48
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tulsi-tea",
+      "name": "Tulsi Tea",
+      "categoryId": "hot-drinks",
+      "subcategory": "Chai",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Chai/Tulsi Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 48
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon-tea",
+      "name": "Lemon Tea",
+      "categoryId": "hot-drinks",
+      "subcategory": "Chai",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Chai/Lemon Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 48
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey-lemon-tea",
+      "name": "Honey Lemon Tea",
+      "categoryId": "hot-drinks",
+      "subcategory": "Chai",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Chai/Honey Lemon Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 48
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "signature-infusion-chai",
+      "name": "Signature Infusion Chai",
+      "categoryId": "hot-drinks",
+      "subcategory": "Chai",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Chai/Signature Infusion Chai.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-heritage-coffee",
+      "name": "Infusion Heritage Hot Coffee",
+      "categoryId": "hot-drinks",
+      "subcategory": "Coffee",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Hot Coffee/Infusion Heritage Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "Hot Chocolate",
+      "categoryId": "hot-drinks",
+      "subcategory": "Coffee",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Hot Coffee/Hot Chocolate.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "core-coffee",
+      "name": "Core Coffee",
+      "categoryId": "hot-drinks",
+      "subcategory": "Coffee",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Hot Coffee/Core Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 68
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "black-coffee",
+      "name": "Black Coffee",
+      "categoryId": "hot-drinks",
+      "subcategory": "Coffee",
+      "description": "",
+      "image": "/assets/images/Hot Drinks/Hot Coffee/Black Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 58
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-signature-ice-tea",
+      "name": "Infusion Signature Ice Tea",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Tea",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Tea/Infusion Signature Ice Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 128
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-ice-tea",
+      "name": "Watermelon Ice Tea",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Tea",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Tea/Watermelon Ice Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peach-ice-tea",
+      "name": "Peach Ice Tea",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Tea",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Tea/Peach Ice Tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon-ice-tea",
+      "name": "Lemon Ice Tea",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Tea",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Tea/Lemon ice tea.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 88
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-heritage-cold-coffee",
+      "name": "Infusion Heritage Cold Coffee",
+      "categoryId": "cold-drinks",
+      "subcategory": "Cold Coffee",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Cold Coffee/Infusion Heritage Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 168
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hazelnut-cold-coffee",
+      "name": "Hazelnut Coffee",
+      "categoryId": "cold-drinks",
+      "subcategory": "Cold Coffee",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Cold Coffee/Hazelnut Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 148
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "caramel-cold-coffee",
+      "name": "Caramel Coffee",
+      "categoryId": "cold-drinks",
+      "subcategory": "Cold Coffee",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Cold Coffee/Caramel Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 128
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mocha-cold-coffee",
+      "name": "Mocha Coffee",
+      "categoryId": "cold-drinks",
+      "subcategory": "Cold Coffee",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Cold Coffee/Mocha Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 128
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chocolate-cold-coffee",
+      "name": "Chocolate Coffee",
+      "categoryId": "cold-drinks",
+      "subcategory": "Cold Coffee",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Cold Coffee/Chocolate Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "signature-coffee",
+      "name": "Signature Coffee",
+      "categoryId": "cold-drinks",
+      "subcategory": "Cold Coffee",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Cold Coffee/Signature Coffee.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "guava-chilli-mojito",
+      "name": "Guava Chilli Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Guava Chilli Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "masala-lemonade-mojito",
+      "name": "Masala Lemonade Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Masala Lemonade Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "spicy-mango-mojito",
+      "name": "Spicy Mango Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Spicy Mango Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-apple-mojito",
+      "name": "Green Apple Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Green Apple Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-mojito",
+      "name": "Watermelon Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Watermelon Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-mojito",
+      "name": "Cranberry Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Cranberry Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "blue-curacao-mojito",
+      "name": "Blue Curacao Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Blue Curacao Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 108
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lime-mint-mojito",
+      "name": "Lime & Mint Mojito",
+      "categoryId": "cold-drinks",
+      "subcategory": "Mojito",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Mojito/Lime & Mint Mojito.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-slush",
+      "name": "Watermelon Slush",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Slush",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Slush/Watermelon Slush.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-apple-slush",
+      "name": "Green Apple Slush",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Slush",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Slush/Green Apple Slush.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 108
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-slush",
+      "name": "Cranberry Slush",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Slush",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Slush/Cranberry Slush.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 108
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kala-khatta-slush",
+      "name": "Kala Khatta Slush",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Slush",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Slush/Kala Khatta Slush.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "strawberry-slush",
+      "name": "Strawberry Slush",
+      "categoryId": "cold-drinks",
+      "subcategory": "Ice Slush",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Ice Slush/Strawberry Slush.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kunafa-shake",
+      "name": "Kunafa Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Kunafa Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 198
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "brownie-shake",
+      "name": "Brownie Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Brownie Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 168
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "dark-chocolate-shake",
+      "name": "Dark Chocolate Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Dark Chocolate Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 168
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kit-kat-shake",
+      "name": "Kit-Kat Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Kit-Kat Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 158
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "oreo-shake",
+      "name": "Oreo Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Oreo Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 158
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "butterscotch-shake",
+      "name": "Butterscotch Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Butterscotch Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mango-shake",
+      "name": "Mango Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Mango Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "strawberry-shake",
+      "name": "Strawberry Shake",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Strawberry Shake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "prab-protein-milk-shake-double-chocolate",
+      "name": "Prab Protein Milk-shake (Double Chocolate)",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Prab Protein Milk-shake (Double Chocolate).jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 85
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "prab-protein-milk-shake-coffee",
+      "name": "Prab Protein Milk-shake (Coffee)",
+      "categoryId": "cold-drinks",
+      "subcategory": "Milk Shakes",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Milk Shakes/Prab Protein Milk-shake (Coffee).webp",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 125
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "strawberry-coolberg",
+      "name": "Strawberry Coolberg",
+      "categoryId": "cold-drinks",
+      "subcategory": "Coolberg",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Coolberg/Strawberry Coolberg.png",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 109
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peach-coolberg",
+      "name": "Peach Coolberg",
+      "categoryId": "cold-drinks",
+      "subcategory": "Coolberg",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Coolberg/Peach Coolberg.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 109
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-coolberg",
+      "name": "Cranberry Coolberg",
+      "categoryId": "cold-drinks",
+      "subcategory": "Coolberg",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Coolberg/Cranberry Coolberg.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 109
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "jugaaro-coolberg",
+      "name": "Jugaaro Coolberg",
+      "categoryId": "cold-drinks",
+      "subcategory": "Coolberg",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Coolberg/Jugaaro Coolberg.webp",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 109
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-white-monster",
+      "name": "Ultra White Monster",
+      "categoryId": "cold-drinks",
+      "subcategory": "Energy Drinks",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Energy Drinks/Ultra White Monster.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 350
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-original-monster",
+      "name": "Ultra Original Monster",
+      "categoryId": "cold-drinks",
+      "subcategory": "Energy Drinks",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Energy Drinks/Ultra Original Monster.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 300
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-pink-monster",
+      "name": "Ultra Pink Monster",
+      "categoryId": "cold-drinks",
+      "subcategory": "Energy Drinks",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Energy Drinks/Ultra Pink Monster.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 300
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "bad-apple-monster",
+      "name": "Bad Apple Monster",
+      "categoryId": "cold-drinks",
+      "subcategory": "Energy Drinks",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Energy Drinks/Bad Apple Monster.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 300
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "rio-punch-monster",
+      "name": "Rio Punch Monster",
+      "categoryId": "cold-drinks",
+      "subcategory": "Energy Drinks",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Energy Drinks/Rio Punch Monster.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 300
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "white-pineapple-monster",
+      "name": "White Pineapple Monster",
+      "categoryId": "cold-drinks",
+      "subcategory": "Energy Drinks",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Energy Drinks/White Pineapple Monster.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 300
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "redbull-250ml-",
+      "name": "Redbull (250ml)",
+      "categoryId": "cold-drinks",
+      "subcategory": "Energy Drinks",
+      "description": "",
+      "image": "/assets/images/Cold Drinks/Energy Drinks/Red Bull.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 125
+        }
+      ],
+      "active": true,
+      "isDeleted": false,
+      "deletedAt": null,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "storia-coconut-water",
+      "name": "Storia Coconut Water",
+      "categoryId": "coconut-water",
+      "description": "",
+      "image": "/assets/images/Coconut Water/Storia Coconut Water.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 60
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-heritage-melt",
+      "name": "Infusion Heritage Melt",
+      "categoryId": "snacks",
+      "subcategory": "Sandwich",
+      "description": "",
+      "image": "/assets/images/Snacks/Sandwich/Infusion Heritage Melt.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 173
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-tikka-melt",
+      "name": "Paneer Tikka Melt",
+      "categoryId": "snacks",
+      "subcategory": "Sandwich",
+      "description": "",
+      "image": "/assets/images/Snacks/Sandwich/Paneer Tikka Melt.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 143
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "trio-delight-sandwich",
+      "name": "Trio Delight Sandwich",
+      "categoryId": "snacks",
+      "subcategory": "Sandwich",
+      "description": "",
+      "image": "/assets/images/Snacks/Sandwich/Trio Delight Sandwich.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 113
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garden-fresh-sandwich",
+      "name": "Garden Fresh Sandwich",
+      "categoryId": "snacks",
+      "subcategory": "Sandwich",
+      "description": "",
+      "image": "/assets/images/Snacks/Sandwich/Garden Fresh Sandwich.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 93
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "blush-bowl-pasta",
+      "name": "Blush Bowl Pasta (Pink Sauce Pasta)",
+      "categoryId": "snacks",
+      "subcategory": "Pasta",
+      "description": "",
+      "image": "/assets/images/Snacks/Pasta/Blush Bowl Pasta (Pink Sauce Pasta).jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 168
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tomato-basil-pasta",
+      "name": "Tomato Basil Pasta (Red Sauce Pasta)",
+      "categoryId": "snacks",
+      "subcategory": "Pasta",
+      "description": "",
+      "image": "/assets/images/Snacks/Pasta/Tomato Basil Pasta (Red Sauce Pasta).jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 148
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "herbed-bechamel-pasta",
+      "name": "Herbed Béchamel Pasta (White Sauce Pasta)",
+      "categoryId": "snacks",
+      "subcategory": "Pasta",
+      "description": "",
+      "image": "/assets/images/Snacks/Pasta/Herbed Béchamel Pasta (White Sauce Pasta).jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "jalapeno-corn-stuffed-garlic-bread",
+      "name": "Jalapeno Corn Stuffed Garlic Bread",
+      "categoryId": "snacks",
+      "description": "",
+      "image": "/assets/images/Snacks/Garlic Bread/Jalapeño Corn Stuffed Garlic Bread.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 188
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheesy-melt-garlic-bread",
+      "name": "Cheesy Melt Garlic Bread",
+      "categoryId": "snacks",
+      "subcategory": "Garlic Bread",
+      "description": "",
+      "image": "/assets/images/Snacks/Garlic Bread/Cheesy Melt Garlic Bread.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 168
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pure-garlic-bread",
+      "name": "Pure Garlic Bread",
+      "categoryId": "snacks",
+      "subcategory": "Garlic Bread",
+      "description": "",
+      "image": "/assets/images/Snacks/Garlic Bread/Pure Garlic Bread.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-velvet-cheese-fries",
+      "name": "Infusion Velvet Cheese Fries",
+      "categoryId": "snacks",
+      "subcategory": "French Fries",
+      "description": "",
+      "image": "/assets/images/Snacks/French-Fries/Infusion Velvet Cheese Fries.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 188
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey-chilli-glazed-potato",
+      "name": "Honey Chilli Glazed Potato",
+      "categoryId": "snacks",
+      "subcategory": "French Fries",
+      "description": "",
+      "image": "/assets/images/Snacks/French-Fries/Honey Chilli Glazed Potato.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 168
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chilli-blaze-potato",
+      "name": "Chilli Blaze Potato",
+      "categoryId": "snacks",
+      "subcategory": "French Fries",
+      "description": "",
+      "image": "/assets/images/Snacks/French-Fries/Chilli Blaze Potato.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 148
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "fiery-peri-peri-fries",
+      "name": "Fiery Peri-Peri Fries",
+      "categoryId": "snacks",
+      "subcategory": "French Fries",
+      "description": "",
+      "image": "/assets/images/Snacks/French-Fries/Fiery Peri-Peri Fries.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "golden-crisp-fries",
+      "name": "Golden Crisp Fries",
+      "categoryId": "snacks",
+      "subcategory": "French Fries",
+      "description": "",
+      "image": "/assets/images/Snacks/French-Fries/Golden Crisp Fries.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-loaded-stack",
+      "name": "Infusion Loaded Stack",
+      "categoryId": "snacks",
+      "subcategory": "Burger",
+      "description": "",
+      "image": "/assets/images/Snacks/Burger/Infusion Loaded Stack.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 188
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-bliss-burger",
+      "name": "Paneer Bliss Burger",
+      "categoryId": "snacks",
+      "subcategory": "Burger",
+      "description": "",
+      "image": "/assets/images/Snacks/Burger/Paneer Bliss Burger.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 158
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-indulgence-burger",
+      "name": "Cheese Indulgence Burger",
+      "categoryId": "snacks",
+      "subcategory": "Burger",
+      "description": "",
+      "image": "/assets/images/Snacks/Burger/Cheese Indulgence Burger.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 128
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "veg-essence-burger",
+      "name": "Veg Essence Burger",
+      "categoryId": "snacks",
+      "subcategory": "Burger",
+      "description": "",
+      "image": "/assets/images/Snacks/Burger/Veg Essence Burger.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 98
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "spiced-aloo-burger",
+      "name": "Spiced Aloo Burger",
+      "categoryId": "snacks",
+      "subcategory": "Burger",
+      "description": "",
+      "image": "/assets/images/Snacks/Burger/Spiced Aloo Burger.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 78
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-wok-hakka",
+      "name": "Infusion Wok Hakka",
+      "categoryId": "snacks",
+      "subcategory": "Noodles",
+      "description": "",
+      "image": "/assets/images/Snacks/Noodles/Infusion Wok Hakka.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 178
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "schezwan-blaze-noodles",
+      "name": "Schezwan Blaze Noodles",
+      "categoryId": "snacks",
+      "subcategory": "Noodles",
+      "description": "",
+      "image": "/assets/images/Snacks/Noodles/Schezwan Blaze Noodles.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 158
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic-essence-noodles",
+      "name": "Garlic Essence Noodles",
+      "categoryId": "snacks",
+      "subcategory": "Noodles",
+      "description": "",
+      "image": "/assets/images/Snacks/Noodles/Garlic Essence Noodles.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 138
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "harvest-veg-noodles",
+      "name": "Harvest Veg Noodles",
+      "categoryId": "snacks",
+      "subcategory": "Noodles",
+      "description": "",
+      "image": "/assets/images/Snacks/Noodles/Harvest Veg Noodles.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 108
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-maxxed-maggi",
+      "name": "Infusion Maxxed Maggi",
+      "categoryId": "snacks",
+      "subcategory": "Maggi",
+      "description": "",
+      "image": "/assets/images/Snacks/Maggi/Infusion Maxxed Maggi.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 163
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-luxe-maggi",
+      "name": "Cheese Luxe Maggi",
+      "categoryId": "snacks",
+      "subcategory": "Maggi",
+      "description": "",
+      "image": "/assets/images/Snacks/Maggi/Cheese Luxe Maggi.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 133
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tandoori-twist-maggi",
+      "name": "Tandoori Twist Maggi",
+      "categoryId": "snacks",
+      "subcategory": "Maggi",
+      "description": "",
+      "image": "/assets/images/Snacks/Maggi/Tandoori Twist Maggi.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 123
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "veggie-comfort-maggi",
+      "name": "Veggie Comfort Maggi",
+      "categoryId": "snacks",
+      "subcategory": "Maggi",
+      "description": "",
+      "image": "/assets/images/Snacks/Maggi/Veggie Comfort Maggi.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 93
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "just-maggi",
+      "name": "Just Maggi",
+      "categoryId": "snacks",
+      "subcategory": "Maggi",
+      "description": "",
+      "image": "/assets/images/Snacks/Maggi/Just Maggi.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 63
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-tikka-supreme",
+      "name": "Paneer Tikka Supreme",
+      "categoryId": "snacks",
+      "subcategory": "Pizza",
+      "description": "",
+      "image": "/assets/images/Snacks/Pizza/Paneer Tikka Supreme.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 318
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garden-harvest-pizza",
+      "name": "Garden Harvest Pizza",
+      "categoryId": "snacks",
+      "subcategory": "Pizza",
+      "description": "",
+      "image": "/assets/images/Snacks/Pizza/Garden Harvest Pizza.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 278
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "margherita-delight",
+      "name": "Margherita Delight",
+      "categoryId": "snacks",
+      "subcategory": "Pizza",
+      "description": "",
+      "image": "/assets/images/Snacks/Pizza/Margherita Delight.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 248
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kurkure-delight-momos",
+      "name": "Kurkure Delight Momos",
+      "categoryId": "snacks",
+      "subcategory": "Dumplings",
+      "description": "",
+      "image": "/assets/images/Snacks/Dumplings/Kurkure Delight Momos.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 228
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "fusion-gravy-momos",
+      "name": "Fusion Gravy Momos",
+      "categoryId": "snacks",
+      "subcategory": "Dumplings",
+      "description": "",
+      "image": "/assets/images/Snacks/Dumplings/Fusion Gravy Momos.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 198
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "golden-crunch-momos",
+      "name": "Golden Crunch Momos",
+      "categoryId": "snacks",
+      "subcategory": "Dumplings",
+      "description": "",
+      "image": "/assets/images/Snacks/Dumplings/Golden Crunch Momos.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 168
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "red-velvet-lava-cake",
+      "name": "Red Velvet Lava Cake",
+      "categoryId": "dessert",
+      "description": "",
+      "image": "/assets/images/Dessert/Red Velvet Lava Cake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 148
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "choco-lava-cake",
+      "name": "Choco Lava Cake",
+      "categoryId": "dessert",
+      "description": "",
+      "image": "/assets/images/Dessert/Choco Lava Cake.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 128
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sizzling-brownie-with-ice-cream",
+      "name": "Sizzling Brownie with Ice Cream",
+      "categoryId": "dessert",
+      "description": "",
+      "image": "/assets/images/Dessert/Sizzling Brownie with Ice Cream.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 118
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hot-brownie",
+      "name": "Hot Brownie",
+      "categoryId": "dessert",
+      "description": "",
+      "image": "/assets/images/Dessert/Hot Brownie.jpg",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 108
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "water-bottle",
+      "name": "Water Bottle",
+      "categoryId": "water-bottles",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 30
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "big-advance",
+      "name": "Big Advance",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "big-gold-flake",
+      "name": "Big Gold Flake",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "connect",
+      "name": "Connect",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 25
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-mild",
+      "name": "Ultra Mild",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mild-classic",
+      "name": "Mild Classic",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "fine-touch",
+      "name": "Fine Touch",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 25
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "marlboro-red",
+      "name": "Marlboro Red",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "double-brust",
+      "name": "Double Brust",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ice-brust",
+      "name": "Ice Brust",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "classic-regular",
+      "name": "Classic Regular",
+      "categoryId": "cigarettes",
+      "description": "",
+      "image": "",
+      "sizes": [
+        {
+          "id": "one",
+          "name": "Regular",
+          "label": "Regular",
+          "price": 28
+        }
+      ],
+      "active": true,
+      "outletId": "outlet-near-skit"
+    }
+  ],
+  "orders": [],
+  "tables": [],
+  "rawMaterials": [
+    {
+      "id": "tea-leaves",
+      "name": "Tea Leaves",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 10000,
+      "minStock": 2500,
+      "costPerUnit": 0.8,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "coffee-powder",
+      "name": "Coffee Powder",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 8000,
+      "minStock": 2000,
+      "costPerUnit": 1.5,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "category": "Dairy",
+      "unit": "ml",
+      "stock": 30000,
+      "minStock": 8000,
+      "costPerUnit": 0.04,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "category": "Pantry",
+      "unit": "g",
+      "stock": 20000,
+      "minStock": 5000,
+      "costPerUnit": 0.02,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "category": "Pantry",
+      "unit": "ml",
+      "stock": 50000,
+      "minStock": 15000,
+      "costPerUnit": 0.001,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ice-cubes",
+      "name": "Ice Cubes",
+      "category": "Cold Prep",
+      "unit": "g",
+      "stock": 20000,
+      "minStock": 5000,
+      "costPerUnit": 0.005,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kulhad-cup",
+      "name": "Kulhad Cup",
+      "category": "Packaging",
+      "unit": "pcs",
+      "stock": 500,
+      "minStock": 100,
+      "costPerUnit": 3,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "category": "Packaging",
+      "unit": "pcs",
+      "stock": 300,
+      "minStock": 50,
+      "costPerUnit": 10,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "bread-slice",
+      "name": "Bread Slice",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 500,
+      "minStock": 120,
+      "costPerUnit": 5,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-slice",
+      "name": "Cheese Slice",
+      "category": "Dairy",
+      "unit": "pcs",
+      "stock": 300,
+      "minStock": 80,
+      "costPerUnit": 8,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "category": "Grains",
+      "unit": "g",
+      "stock": 10000,
+      "minStock": 3000,
+      "costPerUnit": 0.12,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "noodles",
+      "name": "Noodles",
+      "category": "Grains",
+      "unit": "g",
+      "stock": 10000,
+      "minStock": 3000,
+      "costPerUnit": 0.1,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 3000,
+      "minStock": 800,
+      "costPerUnit": 0.3,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 15000,
+      "minStock": 4000,
+      "costPerUnit": 0.05,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tomato-sauce",
+      "name": "Tomato Sauce",
+      "category": "Condiments",
+      "unit": "ml",
+      "stock": 8000,
+      "minStock": 2000,
+      "costPerUnit": 0.15,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chili-sauce",
+      "name": "Chili Sauce",
+      "category": "Condiments",
+      "unit": "ml",
+      "stock": 6000,
+      "minStock": 1500,
+      "costPerUnit": 0.18,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "veg-mix",
+      "name": "Vegetable Mix",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 12000,
+      "minStock": 3000,
+      "costPerUnit": 0.12,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "water-drinking-water-for-beverages",
+      "name": "Water (drinking water for beverages)",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "black-tea-leaves",
+      "name": "Black tea leaves",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-tea-leaves",
+      "name": "Green tea leaves",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tulsi-tea-leaves",
+      "name": "Tulsi tea leaves",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon-tea-blend-powder",
+      "name": "Lemon tea blend / powder",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "category": "Pantry",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cardamom",
+      "name": "Cardamom",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cloves",
+      "name": "Cloves",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "black-pepper",
+      "name": "Black Pepper",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chaat-masala",
+      "name": "Chaat Masala",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tea-concentrate",
+      "name": "Tea Concentrate",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sugar-syrup",
+      "name": "Sugar Syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon-juice",
+      "name": "Lemon Juice",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chilled-milk",
+      "name": "Chilled Milk",
+      "category": "Dairy",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "instant-coffee-coffee-powder",
+      "name": "Instant coffee / coffee powder",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cocoa-powder",
+      "name": "Cocoa powder",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chocolate-syrup",
+      "name": "Chocolate syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "caramel-syrup",
+      "name": "Caramel syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hazelnut-syrup",
+      "name": "Hazelnut syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mocha-syrup",
+      "name": "Mocha syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "vanilla-syrup",
+      "name": "Vanilla syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "blue-curacao-syrup",
+      "name": "Blue Curacao syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-apple-syrup",
+      "name": "Green apple syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-syrup",
+      "name": "Cranberry syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-syrup",
+      "name": "Watermelon syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kala-khatta-syrup",
+      "name": "Kala Khatta Syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peach-syrup",
+      "name": "Peach syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mango-pulp-mango-syrup",
+      "name": "Mango pulp / mango syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mango-syrup",
+      "name": "Mango syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey-lemon-concentrate",
+      "name": "Honey‑lemon concentrate",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mint-leaves",
+      "name": "Mint leaves",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lime-lemon-juice",
+      "name": "Lime / lemon juice",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "soda-water-club-soda",
+      "name": "Soda water / club soda",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "soda",
+      "name": "Soda",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sparkling-water-black-soda",
+      "name": "Sparkling water / black soda",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "vanilla-ice-cream",
+      "name": "Vanilla Ice Cream",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chocolate-ice-cream",
+      "name": "Chocolate Ice Cream",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "butterscotch-ice-cream",
+      "name": "Butterscotch Ice Cream",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "protein-powder-double-chocolate",
+      "name": "Protein powder (double chocolate)",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "protein-powder-coffee",
+      "name": "Protein powder (coffee)",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kunafa-mix",
+      "name": "Kunafa mix",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pistachio-crushed",
+      "name": "Pistachio Crushed",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "brownies-pieces-for-shakes",
+      "name": "Brownies (pieces for shakes)",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "dark-chocolate-compound",
+      "name": "Dark Chocolate Compound",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "oreo-cookies-crumbled",
+      "name": "Oreo cookies (crumbled)",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kitkat-crushed",
+      "name": "KitKat Crushed",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kitkat-bars-mini",
+      "name": "KitKat bars (mini)",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "butterscotch-syrup",
+      "name": "Butterscotch syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "coolberg-strawberry",
+      "name": "Coolberg Strawberry",
+      "category": "Packaged",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "coolberg-peach",
+      "name": "Coolberg Peach",
+      "category": "Packaged",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "coolberg-cranberry",
+      "name": "Coolberg Cranberry",
+      "category": "Packaged",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "coolberg-jugaaro",
+      "name": "Coolberg Jugaaro",
+      "category": "Packaged",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "strawberry-syrup",
+      "name": "Strawberry syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "vanilla-ice-cream-for-milkshakes",
+      "name": "Vanilla ice cream (for milkshakes)",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "storia-coconut-water-packaged-bottle",
+      "name": "Storia Coconut Water (packaged bottle)",
+      "category": "Packaged",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "storia-coconut-water",
+      "name": "Storia Coconut Water",
+      "category": "Packaged",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "guava-syrup",
+      "name": "Guava Syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "guava-juice-guava-pulp",
+      "name": "Guava juice / guava pulp",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chilli-powder",
+      "name": "Chilli Powder",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "red-chilli-powder",
+      "name": "Red chilli powder",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "black-salt",
+      "name": "Black salt",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "masala-mix",
+      "name": "Masala Mix",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "jal-jeera-masala-lemonade-mix",
+      "name": "Jal‑jeera / masala lemonade mix",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mango-puree",
+      "name": "Mango puree",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mango-pulp",
+      "name": "Mango Pulp",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "spicy-mango-mix-mango-chilli",
+      "name": "Spicy mango mix (mango + chilli)",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-juice",
+      "name": "Cranberry juice",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-juice",
+      "name": "Watermelon juice",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-apple-juice",
+      "name": "Green apple juice",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon-ice-tea-mix",
+      "name": "Lemon ice tea mix",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peach-ice-tea-mix",
+      "name": "Peach ice tea mix",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-ice-tea-mix",
+      "name": "Watermelon ice tea mix",
+      "category": "Beverages",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mojito-mint-syrup",
+      "name": "Mojito mint syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "masala-lemonade-syrup",
+      "name": "Masala lemonade syrup",
+      "category": "Beverages",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-ultra-white-can",
+      "name": "Monster Ultra White can",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-ultra-white",
+      "name": "Monster Ultra White",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-ultra-original-can",
+      "name": "Monster Ultra Original can",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-original",
+      "name": "Monster Original",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-ultra-pink-can",
+      "name": "Monster Ultra Pink can",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-pink",
+      "name": "Monster Pink",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-bad-apple-can",
+      "name": "Monster Bad Apple can",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-rio-punch-can",
+      "name": "Monster Rio Punch can",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "monster-white-pineapple-can",
+      "name": "Monster White Pineapple can",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "redbull-250-ml-can",
+      "name": "Redbull 250 ml can",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "redbull-250ml",
+      "name": "Redbull 250ml",
+      "category": "Packaged",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sandwich-bread-loaf",
+      "name": "Sandwich bread loaf",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sandwich-bread",
+      "name": "Sandwich bread",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "burger-buns",
+      "name": "Burger buns",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "burger-bun",
+      "name": "Burger bun",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-blocks",
+      "name": "Paneer blocks",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-slices-processed-cheese",
+      "name": "Cheese slices (processed cheese)",
+      "category": "Dairy",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mozzarella-cheese",
+      "name": "Mozzarella cheese",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheddar-cheese",
+      "name": "Cheddar cheese",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "bread-rolls-sub-roll-for-melts",
+      "name": "Bread rolls / sub roll (for melts)",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "onions",
+      "name": "Onions",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "capsicum",
+      "name": "Capsicum",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "bell-peppers-capsicum",
+      "name": "Bell peppers (capsicum)",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "corn-kernels",
+      "name": "Corn kernels",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "olives",
+      "name": "Olives",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "jalape-os",
+      "name": "Jalapeños",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mushrooms",
+      "name": "Mushrooms",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "vegetable-patties-veg-burger-patty",
+      "name": "Vegetable patties (veg burger patty)",
+      "category": "Vegetables",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "veg-burger-patty",
+      "name": "Veg burger patty",
+      "category": "Vegetables",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-patty",
+      "name": "Paneer Patty",
+      "category": "Dairy",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "aloo-patty",
+      "name": "Aloo patty",
+      "category": "Vegetables",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "burger-sauce",
+      "name": "Burger Sauce",
+      "category": "Sauces",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-tikka-cubes-marination",
+      "name": "Paneer tikka cubes/marination",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-slices",
+      "name": "Cheese slices",
+      "category": "Dairy",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sweet-corn",
+      "name": "Sweet Corn",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sandwich-sauce",
+      "name": "Sandwich Sauce",
+      "category": "Sauces",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tikka-sauce",
+      "name": "Tikka Sauce",
+      "category": "Sauces",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-chutney",
+      "name": "Green Chutney",
+      "category": "Sauces",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "seasoning-mix",
+      "name": "Seasoning Mix",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tomato-ketchup",
+      "name": "Tomato ketchup",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mustard-sauce",
+      "name": "Mustard sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "bbq-sauce",
+      "name": "BBQ sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peri-peri-seasoning",
+      "name": "Peri Peri Seasoning",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "spiced-aloo-patty",
+      "name": "Spiced aloo patty",
+      "category": "Vegetables",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "penne-pasta-shells",
+      "name": "Penne / pasta shells",
+      "category": "Grains",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "red-sauce-tomato-basil-sauce",
+      "name": "Red sauce (tomato basil sauce)",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "red-sauce",
+      "name": "Red sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "white-sauce-b-chamel-mix",
+      "name": "White sauce (béchamel mix)",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "white-sauce",
+      "name": "White sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pink-sauce-mix-tomato-cream",
+      "name": "Pink sauce mix (tomato + cream)",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pink-sauce",
+      "name": "Pink sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cooking-oil",
+      "name": "Cooking Oil",
+      "category": "Pantry",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "olive-oil",
+      "name": "Olive oil",
+      "category": "Pantry",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic-cloves",
+      "name": "Garlic cloves",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "wheat-flour-for-sauces",
+      "name": "Wheat flour (for sauces)",
+      "category": "Grains",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "fresh-cream",
+      "name": "Fresh Cream",
+      "category": "Dairy",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "milk-cream",
+      "name": "Milk cream",
+      "category": "Dairy",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-parmesan-mozzarella",
+      "name": "Cheese (Parmesan, mozzarella)",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hakka-noodles",
+      "name": "Hakka noodles",
+      "category": "Grains",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "schezwan-sauce",
+      "name": "Schezwan sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Soy sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "vinegar",
+      "name": "Vinegar",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "maggi-noodles",
+      "name": "Maggi noodles",
+      "category": "Grains",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "maggi-masala",
+      "name": "Maggi masala",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "extra-cheese-add-on-mix",
+      "name": "Extra cheese add‑on mix",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "maggi-noodles-packet",
+      "name": "Maggi Noodles Packet",
+      "category": "Grains",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "maggi-masala-packet",
+      "name": "Maggi Masala Packet",
+      "category": "Spices",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tandoori-sauce",
+      "name": "Tandoori Sauce",
+      "category": "Sauces",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tandoori-masala-mix",
+      "name": "Tandoori masala mix",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "potatoes-for-fries",
+      "name": "Potatoes (for fries)",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "frozen-french-fries",
+      "name": "Frozen french fries",
+      "category": "Frozen",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "potato-bites",
+      "name": "Potato Bites",
+      "category": "Frozen",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "vegetable-oil-for-frying",
+      "name": "Vegetable oil (for frying)",
+      "category": "Pantry",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peri-peri-masala",
+      "name": "Peri peri masala",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "french-fries-seasoning-peri-peri-chilli",
+      "name": "French fries seasoning (peri‑peri / chilli)",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey-chilli-glaze",
+      "name": "Honey chilli glaze",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey-chilli-sauce",
+      "name": "Honey chilli sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chilli-sauce",
+      "name": "Chilli Sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sesame-seeds",
+      "name": "Sesame Seeds",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic-bread-loaf",
+      "name": "Garlic bread loaf",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic-bread",
+      "name": "Garlic bread",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic-bread-base",
+      "name": "Garlic Bread Base",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic-butter",
+      "name": "Garlic butter",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "corn-kernels-for-stuffed-garlic-bread",
+      "name": "Corn kernels (for stuffed garlic bread)",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "corn",
+      "name": "Corn",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "jalapeno",
+      "name": "Jalapeno",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-sauce",
+      "name": "Cheese Sauce",
+      "category": "Dairy",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-spread",
+      "name": "Cheese Spread",
+      "category": "Dairy",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "bread-crumbs",
+      "name": "Bread crumbs",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "frozen-momos-wrappers",
+      "name": "Frozen momos wrappers",
+      "category": "Frozen",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "momos",
+      "name": "Momos",
+      "category": "Frozen",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "veg-momo-filling-veg-spices-mix",
+      "name": "Veg momo filling (veg & spices mix)",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kurkure-crumbs-panko-crumbs-for-crispy-momos",
+      "name": "Kurkure crumbs / panko crumbs (for crispy momos)",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "momos-chutney",
+      "name": "Momos chutney",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "gravy-sauce-for-momos",
+      "name": "Gravy sauce for momos",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pizza-dough-base",
+      "name": "Pizza dough / base",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pizza-base",
+      "name": "Pizza base",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pizza-base-piece",
+      "name": "Pizza Base Piece",
+      "category": "Bakery",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pizza-sauce",
+      "name": "Pizza sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pizza-seasoning",
+      "name": "Pizza seasoning",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "oregano",
+      "name": "Oregano",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chilli-flakes",
+      "name": "Chilli flakes",
+      "category": "Spices",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-tikka-topping",
+      "name": "Paneer tikka topping",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mixed-pizza-vegetables",
+      "name": "Mixed pizza vegetables",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mixed-veggies-bell-pepper-onion-tomato-corn",
+      "name": "Mixed veggies (bell pepper, onion, tomato, corn)",
+      "category": "Vegetables",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "red-velvet-lava-cake",
+      "name": "Red Velvet Lava Cake",
+      "category": "Dessert",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "choco-lava-cake",
+      "name": "Choco Lava Cake",
+      "category": "Dessert",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chocolate-sauce",
+      "name": "Chocolate Sauce",
+      "category": "Sauces",
+      "unit": "ml",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "red-velvet-cake-mix",
+      "name": "Red velvet cake mix",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chocolate-cake-mix",
+      "name": "Chocolate cake mix",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chocolate-chips-chunks",
+      "name": "Chocolate chips / chunks",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "vanilla-ice-cream-for-sizzling-brownie",
+      "name": "Vanilla ice cream (for sizzling brownie)",
+      "category": "Dairy",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "brownie-base-pre-baked",
+      "name": "Brownie base (pre‑baked)",
+      "category": "Bakery",
+      "unit": "g",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ice-cream-cups",
+      "name": "Ice cream cups",
+      "category": "Frozen",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "water-bottle",
+      "name": "Water Bottle",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "big-advance",
+      "name": "Big Advance",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "big-gold-flake",
+      "name": "Big Gold Flake",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "connect",
+      "name": "Connect",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-mild",
+      "name": "Ultra Mild",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mild-classic",
+      "name": "Mild Classic",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "fine-touch",
+      "name": "Fine Touch",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "marlboro-red",
+      "name": "Marlboro Red",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "double-brust",
+      "name": "Double Brust",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ice-brust",
+      "name": "Ice Brust",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "classic-regular",
+      "name": "Classic Regular",
+      "category": "Packaged",
+      "unit": "pcs",
+      "stock": 0,
+      "minStock": 0,
+      "costPerUnit": 0,
+      "active": true,
+      "outletId": "outlet-near-skit"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "personal-blend-chai",
+      "itemId": "personal-blend-chai",
+      "ingredients": [
+        {
+          "rawMaterialId": "tea-leaves",
+          "amount": 4,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "milk",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "black-tea",
+      "itemId": "black-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "tea-leaves",
+          "amount": 3,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 6,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "signature-infusion-chai",
+      "itemId": "signature-infusion-chai",
+      "ingredients": [
+        {
+          "rawMaterialId": "tea-leaves",
+          "amount": 3,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "milk",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 7,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-heritage-coffee",
+      "itemId": "infusion-heritage-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 6,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "milk",
+          "amount": 150,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hot-chocolate",
+      "itemId": "hot-chocolate",
+      "ingredients": [
+        {
+          "rawMaterialId": "milk",
+          "amount": 160,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cocoa-powder",
+          "amount": 18,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 6,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "core-coffee",
+      "itemId": "core-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "milk",
+          "amount": 140,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 7,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "black-coffee",
+      "itemId": "black-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 4,
+          "unit": "g",
+          "serveType": ""
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 180,
+          "unit": "ml",
+          "serveType": ""
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 5,
+          "unit": "g",
+          "serveType": ""
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-signature-ice-tea",
+      "itemId": "infusion-signature-ice-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "tea-concentrate",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 2,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-ice-tea",
+      "itemId": "watermelon-ice-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "tea-concentrate",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "watermelon-syrup",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 8,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 2,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peach-ice-tea",
+      "itemId": "peach-ice-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "tea-concentrate",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "peach-syrup",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 8,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 2,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon-ice-tea",
+      "itemId": "lemon-ice-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "tea-concentrate",
+          "amount": 110,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 2,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-heritage-cold-coffee",
+      "itemId": "infusion-heritage-cold-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 80,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hazelnut-cold-coffee",
+      "itemId": "hazelnut-cold-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "hazelnut-syrup",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 40,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 80,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "caramel-cold-coffee",
+      "itemId": "caramel-cold-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "caramel-syrup",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 80,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mocha-cold-coffee",
+      "itemId": "mocha-cold-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chocolate-syrup",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cocoa-powder",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 80,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chocolate-cold-coffee",
+      "itemId": "chocolate-cold-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 4,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chocolate-syrup",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 80,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "signature-coffee",
+      "itemId": "signature-coffee",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "coffee-powder",
+          "amount": 4,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 80,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "guava-chilli-mojito",
+      "itemId": "guava-chilli-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "guava-syrup",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 3,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chilli-powder",
+          "amount": 1,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "black-salt",
+          "amount": 1,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "masala-lemonade-mojito",
+      "itemId": "masala-lemonade-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 3,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "masala-mix",
+          "amount": 2,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "black-salt",
+          "amount": 1,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "spicy-mango-mojito",
+      "itemId": "spicy-mango-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "mango-syrup",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 3,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chilli-powder",
+          "amount": 1,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "black-salt",
+          "amount": 1,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-apple-mojito",
+      "itemId": "green-apple-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "green-apple-syrup",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-mojito",
+      "itemId": "watermelon-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "watermelon-syrup",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-mojito",
+      "itemId": "cranberry-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "cranberry-syrup",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "blue-curacao-mojito",
+      "itemId": "blue-curacao-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "blue-curacao-syrup",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lime-mint-mojito",
+      "itemId": "lime-mint-mojito",
+      "ingredients": [
+        {
+          "rawMaterialId": "lemon-juice",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soda",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mint-leaves",
+          "amount": 5,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "watermelon-slush",
+      "itemId": "watermelon-slush",
+      "ingredients": [
+        {
+          "rawMaterialId": "watermelon-syrup",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 220,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 80,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-apple-slush",
+      "itemId": "green-apple-slush",
+      "ingredients": [
+        {
+          "rawMaterialId": "green-apple-syrup",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 220,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 80,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-slush",
+      "itemId": "cranberry-slush",
+      "ingredients": [
+        {
+          "rawMaterialId": "cranberry-syrup",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 220,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 80,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kala-khatta-slush",
+      "itemId": "kala-khatta-slush",
+      "ingredients": [
+        {
+          "rawMaterialId": "kala-khatta-syrup",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 220,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 80,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "strawberry-slush",
+      "itemId": "strawberry-slush",
+      "ingredients": [
+        {
+          "rawMaterialId": "strawberry-syrup",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 220,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 80,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kunafa-shake",
+      "itemId": "kunafa-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 80,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "kunafa-mix",
+          "amount": 40,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "pistachio-crushed",
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "brownie-shake",
+      "itemId": "brownie-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 70,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "brownies-pieces-for-shakes",
+          "amount": 50,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-syrup",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "dark-chocolate-shake",
+      "itemId": "dark-chocolate-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chocolate-ice-cream",
+          "amount": 70,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "dark-chocolate-compound",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kit-kat-shake",
+      "itemId": "kit-kat-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 70,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "kitkat-crushed",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "oreo-shake",
+      "itemId": "oreo-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 70,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "oreo-cookies-crumbled",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "butterscotch-shake",
+      "itemId": "butterscotch-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "butterscotch-ice-cream",
+          "amount": 70,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butterscotch-syrup",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "mango-shake",
+      "itemId": "mango-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mango-pulp",
+          "amount": 50,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "strawberry-shake",
+      "itemId": "strawberry-shake",
+      "ingredients": [
+        {
+          "rawMaterialId": "chilled-milk",
+          "amount": 220,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "strawberry-syrup",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "ice-cubes",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-heritage-melt",
+      "itemId": "infusion-heritage-melt",
+      "ingredients": [
+        {
+          "rawMaterialId": "bread-slice",
+          "amount": 2,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "cheese-slices",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sweet-corn",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sandwich-sauce",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 10,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-tikka-melt",
+      "itemId": "paneer-tikka-melt",
+      "ingredients": [
+        {
+          "rawMaterialId": "bread-slice",
+          "amount": 2,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "paneer-blocks",
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tikka-sauce",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 10,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "trio-delight-sandwich",
+      "itemId": "trio-delight-sandwich",
+      "ingredients": [
+        {
+          "rawMaterialId": "bread-slice",
+          "amount": 2,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cucumber",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cheese-slices",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "sandwich-sauce",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garden-fresh-sandwich",
+      "itemId": "garden-fresh-sandwich",
+      "ingredients": [
+        {
+          "rawMaterialId": "bread-slice",
+          "amount": 2,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cucumber",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "green-chutney",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "blush-bowl-pasta",
+      "itemId": "blush-bowl-pasta",
+      "ingredients": [
+        {
+          "rawMaterialId": "pasta",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "white-sauce",
+          "amount": 70,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "red-sauce",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sweet-corn",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tomato-basil-pasta",
+      "itemId": "tomato-basil-pasta",
+      "ingredients": [
+        {
+          "rawMaterialId": "pasta",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "red-sauce",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "herbed-bechamel-pasta",
+      "itemId": "herbed-bechamel-pasta",
+      "ingredients": [
+        {
+          "rawMaterialId": "pasta",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "white-sauce",
+          "amount": 110,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sweet-corn",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "jalapeno-corn-stuffed-garlic-bread",
+      "itemId": "jalapeno-corn-stuffed-garlic-bread",
+      "ingredients": [
+        {
+          "rawMaterialId": "garlic-bread-base",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sweet-corn",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "jalapeno",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "garlic-butter",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheesy-melt-garlic-bread",
+      "itemId": "cheesy-melt-garlic-bread",
+      "ingredients": [
+        {
+          "rawMaterialId": "garlic-bread-base",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 70,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "garlic-butter",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cheese-sauce",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "pure-garlic-bread",
+      "itemId": "pure-garlic-bread",
+      "ingredients": [
+        {
+          "rawMaterialId": "garlic-bread-base",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "garlic-butter",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-velvet-cheese-fries",
+      "itemId": "infusion-velvet-cheese-fries",
+      "ingredients": [
+        {
+          "rawMaterialId": "frozen-french-fries",
+          "amount": 180,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cheese-sauce",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey-chilli-glazed-potato",
+      "itemId": "honey-chilli-glazed-potato",
+      "ingredients": [
+        {
+          "rawMaterialId": "potato-bites",
+          "amount": 180,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "honey-chilli-sauce",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sesame-seeds",
+          "amount": 3,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "chilli-blaze-potato",
+      "itemId": "chilli-blaze-potato",
+      "ingredients": [
+        {
+          "rawMaterialId": "potato-bites",
+          "amount": 180,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chilli-sauce",
+          "amount": 55,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "fiery-peri-peri-fries",
+      "itemId": "fiery-peri-peri-fries",
+      "ingredients": [
+        {
+          "rawMaterialId": "frozen-french-fries",
+          "amount": 180,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "peri-peri-masala",
+          "amount": 8,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "golden-crisp-fries",
+      "itemId": "golden-crisp-fries",
+      "ingredients": [
+        {
+          "rawMaterialId": "frozen-french-fries",
+          "amount": 180,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "salt",
+          "amount": 2,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-loaded-stack",
+      "itemId": "infusion-loaded-stack",
+      "ingredients": [
+        {
+          "rawMaterialId": "burger-bun",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "veg-burger-patty",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "cheese-slices",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "lettuce",
+          "amount": 15,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "burger-sauce",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-bliss-burger",
+      "itemId": "paneer-bliss-burger",
+      "ingredients": [
+        {
+          "rawMaterialId": "burger-bun",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "paneer-patty",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "cheese-slices",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "lettuce",
+          "amount": 15,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "burger-sauce",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-indulgence-burger",
+      "itemId": "cheese-indulgence-burger",
+      "ingredients": [
+        {
+          "rawMaterialId": "burger-bun",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "veg-burger-patty",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "cheese-slices",
+          "amount": 2,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "cheese-sauce",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "burger-sauce",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "veg-essence-burger",
+      "itemId": "veg-essence-burger",
+      "ingredients": [
+        {
+          "rawMaterialId": "burger-bun",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "veg-burger-patty",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "lettuce",
+          "amount": 15,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "burger-sauce",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "spiced-aloo-burger",
+      "itemId": "spiced-aloo-burger",
+      "ingredients": [
+        {
+          "rawMaterialId": "aloo-patty",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "burger-bun",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "burger-sauce",
+          "amount": 18,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-wok-hakka",
+      "itemId": "infusion-wok-hakka",
+      "ingredients": [
+        {
+          "rawMaterialId": "noodles",
+          "amount": 130,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cabbage",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "carrot",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "soy-sauce",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chilli-sauce",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vinegar",
+          "amount": 8,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "schezwan-blaze-noodles",
+      "itemId": "schezwan-blaze-noodles",
+      "ingredients": [
+        {
+          "rawMaterialId": "noodles",
+          "amount": 130,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cabbage",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "carrot",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "schezwan-sauce",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "soy-sauce",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garlic-essence-noodles",
+      "itemId": "garlic-essence-noodles",
+      "ingredients": [
+        {
+          "rawMaterialId": "noodles",
+          "amount": 130,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "garlic",
+          "amount": 12,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cabbage",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "soy-sauce",
+          "amount": 12,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "harvest-veg-noodles",
+      "itemId": "harvest-veg-noodles",
+      "ingredients": [
+        {
+          "rawMaterialId": "noodles",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cabbage",
+          "amount": 40,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "carrot",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "soy-sauce",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chilli-sauce",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 12,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "infusion-maxxed-maggi",
+      "itemId": "infusion-maxxed-maggi",
+      "ingredients": [
+        {
+          "rawMaterialId": "maggi-noodles-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "maggi-masala-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sweet-corn",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 10,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cheese-luxe-maggi",
+      "itemId": "cheese-luxe-maggi",
+      "ingredients": [
+        {
+          "rawMaterialId": "maggi-noodles-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "maggi-masala-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 45,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "cheese-sauce",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 10,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tandoori-twist-maggi",
+      "itemId": "tandoori-twist-maggi",
+      "ingredients": [
+        {
+          "rawMaterialId": "maggi-noodles-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "maggi-masala-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "tandoori-sauce",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 10,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "veggie-comfort-maggi",
+      "itemId": "veggie-comfort-maggi",
+      "ingredients": [
+        {
+          "rawMaterialId": "maggi-noodles-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "maggi-masala-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "carrot",
+          "amount": 20,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "just-maggi",
+      "itemId": "just-maggi",
+      "ingredients": [
+        {
+          "rawMaterialId": "maggi-noodles-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "maggi-masala-packet",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 5,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "paneer-tikka-supreme",
+      "itemId": "paneer-tikka-supreme",
+      "ingredients": [
+        {
+          "rawMaterialId": "pizza-base-piece",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "pizza-sauce",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "paneer-blocks",
+          "amount": 90,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tikka-sauce",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sweet-corn",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 4,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "garden-harvest-pizza",
+      "itemId": "garden-harvest-pizza",
+      "ingredients": [
+        {
+          "rawMaterialId": "pizza-base-piece",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "pizza-sauce",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 110,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "tomato",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "sweet-corn",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "jalapeno",
+          "amount": 15,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 4,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "margherita-delight",
+      "itemId": "margherita-delight",
+      "ingredients": [
+        {
+          "rawMaterialId": "pizza-base-piece",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "pizza-sauce",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "mozzarella-cheese",
+          "amount": 130,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 4,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "red-velvet-lava-cake",
+      "itemId": "red-velvet-lava-cake",
+      "ingredients": [
+        {
+          "rawMaterialId": "red-velvet-lava-cake",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "chocolate-sauce",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 40,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "choco-lava-cake",
+      "itemId": "choco-lava-cake",
+      "ingredients": [
+        {
+          "rawMaterialId": "choco-lava-cake",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "chocolate-sauce",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 30,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "sizzling-brownie-with-ice-cream",
+      "itemId": "sizzling-brownie-with-ice-cream",
+      "ingredients": [
+        {
+          "rawMaterialId": "brownies-pieces-for-shakes",
+          "amount": 80,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "vanilla-ice-cream",
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-sauce",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "butter",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-chips-chunks",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "hot-brownie",
+      "itemId": "hot-brownie",
+      "ingredients": [
+        {
+          "rawMaterialId": "brownies-pieces-for-shakes",
+          "amount": 90,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chocolate-sauce",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chocolate-chips-chunks",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "kurkure-delight-momos",
+      "itemId": "kurkure-delight-momos",
+      "ingredients": [
+        {
+          "rawMaterialId": "momos",
+          "amount": 8,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "kurkure-crumbs-panko-crumbs-for-crispy-momos",
+          "amount": 40,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mayonnaise",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chilli-sauce",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "fusion-gravy-momos",
+      "itemId": "fusion-gravy-momos",
+      "ingredients": [
+        {
+          "rawMaterialId": "momos",
+          "amount": 8,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "gravy-sauce-for-momos",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "onion",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "capsicum",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "chilli-sauce",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "seasoning-mix",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "golden-crunch-momos",
+      "itemId": "golden-crunch-momos",
+      "ingredients": [
+        {
+          "rawMaterialId": "momos",
+          "amount": 8,
+          "unit": "pcs"
+        },
+        {
+          "rawMaterialId": "bread-crumbs",
+          "amount": 40,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "mayonnaise",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "chilli-sauce",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "cooking-oil",
+          "amount": 20,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "storia-coconut-water",
+      "itemId": "storia-coconut-water",
+      "ingredients": [
+        {
+          "rawMaterialId": "storia-coconut-water",
+          "amount": 1,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "strawberry-coolberg",
+      "itemId": "strawberry-coolberg",
+      "ingredients": [
+        {
+          "rawMaterialId": "coolberg-strawberry",
+          "amount": 1,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "peach-coolberg",
+      "itemId": "peach-coolberg",
+      "ingredients": [
+        {
+          "rawMaterialId": "coolberg-peach",
+          "amount": 1,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "cranberry-coolberg",
+      "itemId": "cranberry-coolberg",
+      "ingredients": [
+        {
+          "rawMaterialId": "coolberg-cranberry",
+          "amount": 1,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "jugaaro-coolberg",
+      "itemId": "jugaaro-coolberg",
+      "ingredients": [
+        {
+          "rawMaterialId": "coolberg-jugaaro",
+          "amount": 1,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-white-monster",
+      "itemId": "ultra-white-monster",
+      "ingredients": [
+        {
+          "rawMaterialId": "monster-ultra-white",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-original-monster",
+      "itemId": "ultra-original-monster",
+      "ingredients": [
+        {
+          "rawMaterialId": "monster-original",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "ultra-pink-monster",
+      "itemId": "ultra-pink-monster",
+      "ingredients": [
+        {
+          "rawMaterialId": "monster-pink",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "bad-apple-monster",
+      "itemId": "bad-apple-monster",
+      "ingredients": [
+        {
+          "rawMaterialId": "monster-bad-apple-can",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "rio-punch-monster",
+      "itemId": "rio-punch-monster",
+      "ingredients": [
+        {
+          "rawMaterialId": "monster-rio-punch-can",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "white-pineapple-monster",
+      "itemId": "white-pineapple-monster",
+      "ingredients": [
+        {
+          "rawMaterialId": "monster-white-pineapple-can",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "redbull-250ml-",
+      "itemId": "redbull-250ml-",
+      "ingredients": [
+        {
+          "rawMaterialId": "redbull-250-ml-can",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "green-tea",
+      "itemId": "green-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "green-tea-leaves",
+          "amount": 2,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 180,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "tulsi-tea",
+      "itemId": "tulsi-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "tulsi-tea-leaves",
+          "amount": 2,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 180,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "lemon-tea",
+      "itemId": "lemon-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "lemon-tea-blend-powder",
+          "amount": 2,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "lemon",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 180,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "sugar",
+          "amount": 6,
+          "unit": "g"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    },
+    {
+      "id": "honey-lemon-tea",
+      "itemId": "honey-lemon-tea",
+      "ingredients": [
+        {
+          "rawMaterialId": "honey",
+          "amount": 12,
+          "unit": "g"
+        },
+        {
+          "rawMaterialId": "lemon",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "rawMaterialId": "water",
+          "amount": 180,
+          "unit": "ml"
+        }
+      ],
+      "outletId": "outlet-near-skit"
+    }
+  ],
+  "inventoryHistory": []
+}

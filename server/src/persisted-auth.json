@@ -1,0 +1,32 @@
+[
+  {
+    "email": "owner@theinfusionsaga.com",
+    "role": "admin",
+    "passwordHash": "$2b$10$CxUS53RWCaDcmScgnwOf9O1iabsEnkJxGF6GfM3Ea5sC9KGJ7x/9i",
+    "verified": true,
+    "verificationToken": null,
+    "verificationExpiresAt": null,
+    "passwordResetToken": null,
+    "passwordResetExpiresAt": null,
+    "passwordSetAt": "2026-07-25T08:18:44.779Z",
+    "mustChangePassword": false,
+    "isActive": true,
+    "updatedAt": "2026-07-25T08:18:44.781Z",
+    "createdAt": "2026-06-04T18:55:49.822Z"
+  },
+  {
+    "email": "biller@theinfusionsaga.com",
+    "role": "biller",
+    "passwordHash": "$2b$10$MbtGwU98XUUbkO5nd8vJJ./UPpmHpN3bvJOwSsPrm4v29fPSHdcjG",
+    "verified": true,
+    "verificationToken": null,
+    "verificationExpiresAt": null,
+    "passwordResetToken": null,
+    "passwordResetExpiresAt": null,
+    "passwordSetAt": "2026-07-25T08:18:44.785Z",
+    "mustChangePassword": false,
+    "isActive": true,
+    "updatedAt": "2026-07-25T08:18:44.785Z",
+    "createdAt": "2026-06-04T18:55:49.823Z"
+  }
+]
