@@ -2439,7 +2439,7 @@ function OrderTracking({ orderId }) {
   if (!order) {
     if (notFound) {
       return (
-        <div className="min-h-screen overflow-hidden bg-[linear-gradient(135deg,#f6dfc6_0%,#f9b8a9_38%,#f5e5ce_68%,#d8dec8_100%)] text-stone-950 flex items-center justify-center p-4">
+        <div className="min-h-screen overflow-hidden bg-[linear-gradient(135deg,#f6dfc6_0%,#f9b8a9_38%,#f5e5ce_68%,#d8dec8_100%)] text-stone-950 flex items-center justify-center p-4 max-md:min-h-[100dvh]">
           <div className="glass-card w-full max-w-md p-8 text-center">
             <h2 className="text-2xl font-black">Order Not Found</h2>
             <p className="mt-3 text-sm text-stone-600">
@@ -2775,7 +2775,7 @@ function DetailModal({ item, onClose, onAdd }) {
             )}
           </div>
 
-          <div className="detail-body flex-1 min-h-0 gap-2 overflow-visible px-3 py-2" style={{ overflow: "visible", overflowY: "visible" }}>
+          <div className="detail-body flex-1 min-h-0 gap-2 overflow-visible px-3 py-2 max-md:!overflow-y-auto" style={{ overflow: "visible", overflowY: "visible" }}>
             <div className="price-block !px-2 !py-2">
               <span className="price-label">PRICE</span>
               <span className="price-value">{rupees(totalPrice)}</span>
@@ -3094,7 +3094,7 @@ function CigarettesModal({ items = [], onClose, onAdd }) {
           </div>
 
           <div className="detail-body flex flex-1 min-h-0 flex-col overflow-hidden p-0 pb-0">
-            <div className="flex-1 overflow-hidden px-1.75 pb-0 pt-0.25">
+            <div className="flex-1 overflow-hidden px-1.75 pb-0 pt-0.25 max-md:min-h-0 max-md:overflow-y-auto">
               <div className="flex flex-col gap-0.25 md:gap-0.5">
                 {cigaretteItems.length === 0 ? (
                   <div className="rounded-2xl border border-dashed border-stone-200 bg-white p-2.5 text-sm text-stone-500">No active cigarette items are available right now.</div>
@@ -5360,7 +5360,7 @@ function PaidPaymentModal({ order, onClose, onSaved }) {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center" style={{ background: "rgba(0,0,0,0.5)" }}>
-      <div className="w-full max-w-md rounded-[1.5rem] bg-white p-5 shadow-lg">
+      <div className="w-full max-w-md rounded-[1.5rem] bg-white p-5 shadow-lg max-md:max-h-[calc(100dvh-2rem)] max-md:overflow-y-auto">
         <div className="flex items-start justify-between gap-3">
           <div>
             <h2 className="text-xl font-black">Mark as Paid</h2>
