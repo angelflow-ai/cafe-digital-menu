@@ -497,8 +497,8 @@ export default function AboutCafe({ navigate }) {
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden fixed inset-x-0 top-[65px] border-b border-neutral-200 bg-white/98 px-6 py-8 backdrop-blur-xl shadow-xl">
-            <nav className="flex flex-col space-y-5 text-center">
+          <div className="lg:hidden fixed inset-x-0 top-[65px] border-b border-neutral-200 bg-white/98 px-6 py-8 backdrop-blur-xl shadow-xl max-lg:absolute max-lg:top-full max-lg:z-0 max-lg:max-h-[calc(100dvh-100%)] max-lg:overflow-y-auto max-lg:bg-[#FAF8F5] max-lg:backdrop-blur-none max-lg:px-5 max-lg:pt-2 max-lg:pb-5 max-lg:shadow-md">
+            <nav className="flex flex-col space-y-5 text-center max-lg:space-y-0 max-lg:[&>button]:w-full max-lg:[&>button]:min-h-12 max-lg:[&>button]:text-base max-lg:[&>button]:text-[#4A0E17] max-lg:[&>button+button]:border-t max-lg:[&>button+button]:border-neutral-200 max-lg:[&>button:hover]:bg-neutral-100 max-lg:[&>button:active]:bg-neutral-200">
               <button
                 type="button"
                 onClick={() => scrollToSection("hero")}
